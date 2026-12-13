@@ -40,7 +40,6 @@ and a leaderboard that never sleeps.
 Thanks for stopping by. Say hi, open an issue, or try something I made. 💛
 
 <div align="center">
-
-اتعمل بحب في مصر 🇪🇬
+ 🇪🇬
 
 </div>
