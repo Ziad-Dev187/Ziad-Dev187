@@ -18,7 +18,7 @@ Your phone and your laptop, finally talking to each other. No account, no
 cloud, no cable — files, clipboard, notifications, touchpad, and your laptop
 camera on your phone, all on your own Wi-Fi.
 
-### 🛠️ [Djn — دجن](https://github.com/Ziad-Dev187/djn-windows-toolbox)
+### 🛠️ [Djn Toolbox — دجن تول بوكس](https://github.com/Ziad-Dev187/djn-windows-toolbox)
 A bilingual Arabic/English Windows toolbox with 163 tools and a 357-app
 library. Cleanup, gaming, security, network — one friendly app, self-updating.
 
