@@ -22,6 +22,11 @@ camera on your phone, all on your own Wi-Fi.
 A bilingual Arabic/English Windows toolbox with 163 tools and a 357-app
 library. Cleanup, gaming, security, network — one friendly app, self-updating.
 
+### [Djn Phantom](https://github.com/Ziad-Dev187/djn-phantom)
+A formal, open-source CTF operations console for Kali Linux. Challenge
+management, target and web laboratories, APK and IPA autopsy, cryptography,
+forensics, and professional reporting. Fully local.
+
 ### 🎮 ابن النيل — Ibn El-Nil
 A modern Egyptian daily-life browser game. Jobs, missions, crews, seasons —
 and a leaderboard that never sleeps.
