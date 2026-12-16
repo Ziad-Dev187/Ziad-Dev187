@@ -35,10 +35,8 @@ and a leaderboard that never sleeps.
 
 ## How I like to build
 
-- **Arabic first, properly** — real right-to-left, not an afterthought.
 - **Private by design** — your data stays on your devices whenever it can.
-- **Human over robotic** — software should sound like a person wrote it,
-  because a person did.
+
 - **Tested like I mean it** — I try to break my own work before anyone else
   has to.
 
